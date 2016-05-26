@@ -70,6 +70,6 @@ For Android platform, the following command will run the this app on a real Andr
  
 It will prepare the android building environment and build the app package for Android platform, and finally run it on the target device.
 
-![hello-tns](https://github.com/hantsy/nativescript-ng2-sample/wiki/hello-tns.png)
+![hello-tns](https://github.com/hantsy/nativescript-ng2-sample/wiki/1-hello.png)
     
 If you want to run it in an Android emulator, append a **--emulator** to the above command.    
