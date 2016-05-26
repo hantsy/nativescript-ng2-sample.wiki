@@ -18,13 +18,13 @@ You could see the following info.
     >2.0.1
     
     
-##Create a NativeScript project
+##Create a project
 
 Execute `tns create` line to create a project.
 
     tns create ns-sample --ng    
     
-**ns-sample** is the project name. **-ng** tell `tns` command to generate the project and use **Angular** integration. It also use **Typescript** by default.
+**ns-sample** is the project name. The parameter **--ng** tells `tns` command to generate the project with **Angular** integration. It also use **Typescript** by default.
 
 Enter the generated project folder.
 
@@ -52,24 +52,39 @@ You will see the following project structure.
 
 ##Run the project
 
-Add platform support into this project.
+In order to build the project successfully, you have to install essential software firstly. Please read the [NativeScript Setup](http://docs.nativescript.org/angular/start/quick-setup.html) for more details.
+
+### Run on IOS
+
+Under Mac OS system, use the following command to add `ios` platform support to this project.
 
     tns platform add ios
+	
+If you are using Mac OS system, execute command `tns run ios` to run this app in a real device.
+
+	tns run ios
+	
+If you want to run it on a emulator. Run the following command instead.
+
+    tns run ios --emulator
+
+### Run on Android	
 
 For Android, use the following command line alternatively.
 
     tns platform add android
     
-In order to build the app successfully, you have to install essential software firstly. Please read the [NativeScript Setup](http://docs.nativescript.org/angular/start/quick-setup.html) for more details.
-
-If you are using Mac OS system, execute command `tns run ios` to run this app in a real device .
-
 For Android platform, the following command will run the this app on a real Android device or a Genymotion virtual machine. Before run this command, please make sure there is a device connected or a Genymotion virtual device is started. 
 
     tns run android
  
 It will prepare the android building environment and build the app package for Android platform, and finally run it on the target device.
+  
+If you want to run it in an Android emulator, append a **--emulator** to the above command.    
+
+    tns run android --emulator
+	
+The following is the screen when run it on a Genymotion virtual device.
 
 ![hello-tns](https://github.com/hantsy/nativescript-ng2-sample/wiki/1-hello.png)
-    
-If you want to run it in an Android emulator, append a **--emulator** to the above command.    
+	
